@@ -8,7 +8,9 @@ Python3 –version
 If not installed, then utilize following commands:
 
 `sudo apt-get update`
+
 `sudo apt install python3`
+
 `sudo apt install python`
 
 
